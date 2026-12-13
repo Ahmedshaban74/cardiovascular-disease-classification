@@ -7,10 +7,6 @@ Deep Learning course project re-implementing a published ANN (MLP) model with We
 - **Source:** Cardiovascular Disease dataset (`data/raw/cardio_train.csv`, 70,000 raw records) — *https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset*.
 - **Target:** `cardio` (binary: `0` = no cardiovascular disease, `1` = cardiovascular disease).
 - **Features (11):** `age`, `gender`, `height`, `weight`, `ap_hi`, `ap_lo`, `cholesterol`, `gluc`, `smoke`, `alco`, `active`.
-- **Data Splits (after cleaning/preprocessing):**
-  - Train: `54,886` rows (`data/processed/train.csv`)
-  - Validation: `6,861` rows (`data/processed/val.csv`)
-  - Test: `6,861` rows (`data/processed/test.csv`)
 
 ## Setup
 
