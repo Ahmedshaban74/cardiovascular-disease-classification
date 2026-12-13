@@ -1,8 +1,8 @@
 import numpy as np
 import tensorflow as tf
-from tensorflow import keras
-from tensorflow.keras.models import Sequential
-from tensorflow.keras.layers import Input, Dense, Dropout
+import keras
+from keras.models import Sequential
+from keras.layers import Input, Dense, Dropout
 
 
 def build_model(input_dim):

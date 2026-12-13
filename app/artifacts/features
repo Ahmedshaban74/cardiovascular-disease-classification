@@ -1,0 +1,22 @@
+{
+    "features": [
+        "age",
+        "gender",
+        "height",
+        "weight",
+        "ap_hi",
+        "ap_lo",
+        "cholesterol",
+        "gluc",
+        "smoke",
+        "alco",
+        "active"
+    ],
+    "scaled_features": [
+        "age",
+        "height",
+        "weight",
+        "ap_hi",
+        "ap_lo"
+    ]
+}

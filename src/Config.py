@@ -16,6 +16,7 @@ PROC_TEST_FILE = PROCESSED_DIR / "test.csv"
 
 MODELS_DIR = ROOT / "models"
 RESULTS_DIR = ROOT / "results"
+APP_DIR = ROOT / "app"
 # Seed for reproducibility 
 SEED = 42
 
